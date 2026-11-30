@@ -371,7 +371,7 @@
         t.members.map(function (m) { return '<li>' + esc(m) + '</li>'; }).join('') + '</ul></div>';
     }).join('');
     mount(
-      '<div class="title-head"><div class="kicker">★ The Office Edition ★</div>' +
+      '<div class="title-head">' +
       '<h1><span class="w1">The</span> <span class="w2">Big</span> <span class="w3">Fat</span> <span class="w4">Quiz</span></h1>' +
       '<div class="sub"><span>of the Year</span><span class="yr">' + Q.year + '</span></div></div>' +
       '<div class="join"><div class="qrwrap"><div class="qrcard">' + qrSvg(url) + '<div class="scan">Scan to join!<small>then tap your team</small></div></div></div>' +

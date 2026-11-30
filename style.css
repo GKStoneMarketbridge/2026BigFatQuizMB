@@ -74,7 +74,7 @@ button { font-family: inherit; }
 #confetti { position: absolute; inset: 0; z-index: 40; pointer-events: none; }
 
 /* ==================== TITLE ==================== */
-.title-head { position: absolute; left: 0; right: 0; top: 14px; text-align: center; }
+.title-head { position: absolute; left: 0; right: 0; top: 56px; text-align: center; }
 .title-head .kicker { font-family: var(--font-h); font-size: 30px; letter-spacing: .5em; color: var(--ac); text-transform: uppercase; }
 .title-head h1 { margin: 0; line-height: .95; font-family: var(--font-h); font-weight: 400; text-transform: uppercase; font-size: 150px; letter-spacing: .01em;
   text-shadow: 0 7px 0 rgba(0,0,0,.35); }
@@ -274,7 +274,7 @@ button { font-family: inherit; }
 .qtext.vis { top: 160px; height: 150px; font-size: 54px; }
 .qtext.vis.long { font-size: 44px; } .qtext.vis.xlong { font-size: 38px; }
 .qvisual { position: absolute; left: 0; right: 0; top: 300px; height: 180px; text-align: center; font-size: 136px; line-height: 180px; letter-spacing: .14em; white-space: nowrap; filter: drop-shadow(0 10px 0 rgba(0,0,0,.28)); animation: emojiIn .9s .2s cubic-bezier(.2,1.6,.4,1) both; }
-.qvisual img { max-height: 176px; max-width: 900px; border-radius: 20px; vertical-align: middle; border: 5px solid #fff; }
+.qvisual img { max-height: 176px; max-width: 900px; width: auto; border-radius: 20px; vertical-align: middle; border: 5px solid #fff; }
 .rv-q .rvm { color: var(--ac); font-family: var(--font-h); font-weight: 400; letter-spacing: .1em; text-transform: uppercase; }
 .rv-q { font-size: 30px; line-height: 1.15; top: 112px; }
 .rv-ans { top: 205px; }
