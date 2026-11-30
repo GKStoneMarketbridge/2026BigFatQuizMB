@@ -388,13 +388,13 @@
     var mx = fmt(CFG.maxPoints), mn = fmt(Math.round(CFG.maxPoints * CFG.minFraction));
     var rules = [
       ['📱', 'Scan & join', 'Scan the QR code, then tap your team. Every phone on a team can play along.'],
-      ['🎯', Q.rounds.length + ' rounds, ' + Q.rounds.reduce(function (a, r) { return a + r.questions.length; }, 0) + ' questions', 'One question for every month of the year, including picture and music questions.'],
+      ['🎯', 'One question a month', 'One question for every month of the year, plus a few bonus questions sprinkled in along the way.'],
       ['👆', 'Tap it or type it', 'Multiple choice: ' + CFG.mcSeconds + ' seconds. Typed answers: ' + CFG.typeSeconds + ' seconds, and spelling mistakes are forgiven.'],
       ['⚡', 'Speed is points', 'Up to ' + mx + ' points per correct answer. Be instant for the lot, or bag ' + mn + ' at the buzzer.'],
       ['🔒', 'First answer locks', 'The first answer from any phone on your team is locked in. No take-backs, so talk fast!'],
       ['📊', 'Scoreboards', 'Scores after every round. Any ties are settled by who answered fastest overall.'],
       ['🚫', 'No Googling', 'Phones are for answering only. The host rules on typed answers, and the host is never wrong.'],
-      ['🎉', 'Be loud, be silly', 'Heckling is encouraged and wrong answers will be read aloud. Winners get eternal glory.']
+      ['🎉', 'Be loud, be silly', 'Heckling is encouraged. Winners get eternal glory.']
     ];
     mount('<div class="rules-head h">How it <span>works</span></div><div class="rules-grid">' +
       rules.map(function (r, i) { return '<div class="rule" style="animation-delay:' + (0.15 + i * 0.09) + 's"><div class="ic">' + r[0] + '</div><div><h3>' + r[1] + '</h3><p>' + r[2] + '</p></div></div>'; }).join('') + '</div>');
@@ -567,7 +567,7 @@
         html += rowHtml(r.n, { rank: r.rank, rk: r.rank, score: r.score, pct: r.score / max * 100, cls: 'hidden' }).replace('class="row hidden"', 'class="row hidden" data-rank="' + r.rank + '"');
       }
     });
-    mount('<div class="bhead"><h2 class="h">Final scores</h2><div class="sub">the rest of the field… who’s on the podium?</div></div><div class="rows" id="rows">' + html + '</div><div class="hintbar" id="hb"></div>', true);
+    mount('<div class="bhead"><h2 class="h">Final scores</h2></div><div class="rows" id="rows">' + html + '</div><div class="hintbar" id="hb"></div>', true);
     var order = []; for (var r = TEAMS.length; r >= 3; r--) { order.push(r); }
     var idx = 0, done = false;
     function reveal(rank, quiet) {
