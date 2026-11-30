@@ -31,7 +31,7 @@
   function picker() {
     clearInterval(timerIv);
     if (!hostId) { return manual(); }
-    show('<div class="logo">BIG FAT QUIZ<small>OF THE YEAR ' + 2026 + '</small></div><div class="lead">Which team are you on?</div><div class="grid">' +
+    show('<div class="logo">THE BIG FAT QUIZ<small>OF THE YEAR ' + 2026 + '</small></div><div class="lead">Which team are you on?</div><div class="grid">' +
       TEAMS.map(function (t) {
         return '<button class="tbtn" data-n="' + t.n + '" style="--tc:' + t.color + '"><b>' + esc(tname(t)) + '</b><span>' + esc(t.members.map(function (m) { return m.split(' ')[0]; }).join(', ')) + '</span></button>';
       }).join('') + '</div><button class="link" id="chg">Wrong quiz? Enter a code</button>');
@@ -41,7 +41,7 @@
     $('#chg').onclick = manual;
   }
   function manual() {
-    show('<div class="logo">BIG FAT QUIZ<small>OF THE YEAR 2026</small></div><div class="lead">Enter the code shown on the big screen</div>' +
+    show('<div class="logo">THE BIG FAT QUIZ<small>OF THE YEAR 2026</small></div><div class="lead">Enter the code shown on the big screen</div>' +
       '<input class="code" id="cd" maxlength="6" autocomplete="off" autocapitalize="characters" placeholder="ABC123"><button class="go" id="gcd">Join</button>');
     $('#gcd').onclick = function () {
       var v = $('#cd').value.trim().toLowerCase().replace(/[^a-z0-9]/g, '');

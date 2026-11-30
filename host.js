@@ -372,7 +372,7 @@
     }).join('');
     mount(
       '<div class="title-head"><div class="kicker">★ The Office Edition ★</div>' +
-      '<h1><span class="w2">Big</span> <span class="w3">Fat</span> <span class="w4">Quiz</span></h1>' +
+      '<h1><span class="w1">The</span> <span class="w2">Big</span> <span class="w3">Fat</span> <span class="w4">Quiz</span></h1>' +
       '<div class="sub"><span>of the Year</span><span class="yr">' + Q.year + '</span></div></div>' +
       '<div class="join"><div class="qrwrap"><div class="qrcard">' + qrSvg(url) + '<div class="scan">Scan to join!<small>then tap your team</small></div></div></div>' +
       '<div class="joininfo">Can’t scan? Go to<br><span class="url">' + esc(short) + '</span><br>and enter code <span class="code">' + code + '</span></div>' +
@@ -608,7 +608,7 @@
   };
   views.winner = function () {
     var fin = standingsUpTo(LAST), t1 = fin[0], t2 = fin[1];
-    mount('<div class="spot"></div><div class="reveal-wrap" id="rw"><div class="drum small">And the winners of the<br>Big Fat Quiz of the Year ' + Q.year + '<br>are<span class="dots-anim"></span></div></div>', true);
+    mount('<div class="spot"></div><div class="reveal-wrap" id="rw"><div class="drum small">And the winners of the<br>The Big Fat Quiz of the Year ' + Q.year + '<br>are<span class="dots-anim"></span></div></div>', true);
     snd.drum(3);
     var n = 3;
     function cd() {

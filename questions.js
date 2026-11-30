@@ -21,7 +21,7 @@
    NOTE: the December question looks ahead to London's New Year's Eve fireworks (31 December 2026).
 ------------------------------------------------------------------- */
 window.BFQ_QUIZ = {
-  title: 'Big Fat Quiz of the Year',
+  title: 'The Big Fat Quiz of the Year',
   year: 2026,
   settings: {
     maxPoints: 1000,     // points for an instant correct answer
