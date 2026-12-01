@@ -453,7 +453,7 @@
     snd.start();
     if (q.audio) { later(function () { playClip(q); }, 700); }
     every(tick, 100); tick();
-    cur.skip = function () { if (Date.now() - st.qStart > 1500) { endQuestion(); } else { cur.skip = steps[st.step].k === 'q' ? arguments.callee : null; } };
+    cur.skip = function skipQ() { if (Date.now() - st.qStart > 1500) { endQuestion(); } else { cur.skip = steps[st.step].k === 'q' ? skipQ : null; } };
   };
   function setTimer(rem, limit) {
     var arc = $('#arc'), tn = $('#tn'), t = $('#timer'); if (!arc) { return; }
