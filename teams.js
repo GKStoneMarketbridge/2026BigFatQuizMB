@@ -5,7 +5,7 @@
    To give a team a name, add  name: 'The Quizzly Bears'  to its entry.
 ------------------------------------------------------------------- */
 window.BFQ_TEAMS = [
-  { n: 1,  name: 'Trivia Newton-John', color: '#ff4d6d', members: ['Sofia Pietrangelo Goulart', 'Stephanie May', 'Bruce Tatum-Gill', 'Jack Hall', 'Kyle Ryan'] },
+  { n: 1,  name: 'Trivia Newton-John', color: '#ff4d6d', members: ['Sofia Pietrangelo Goulart', 'Stephanie May', 'Bruce Tatum-Gill', 'Kyle Ryan'] },
   { n: 2,  name: 'The Factstreet Boys', color: '#ff8a3d', members: ['Molly Langley', 'Lisa Davis', 'Pavneet Jheeta', 'Elin Cave', 'Nicola Stephens'] },
   { n: 3,  name: 'Let’s Get Quizzical', color: '#ffc233', members: ['Adam Gatley', 'Sarah Slingerland', 'Joseph Meaney', 'Carolyn Naish', 'Barnaby Rivett'] },
   { n: 4,  name: 'Quiztina Aguilera', color: '#b8e03b', members: ['Joshua Sandy', 'Sian Church', 'Hannah Delaney Cannon', 'Alexandra Young', 'Minaz Tejani'] },
