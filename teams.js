@@ -15,7 +15,7 @@ window.BFQ_TEAMS = [
   { n: 8,  name: 'Quiztopher Columbus', color: '#3b9eff', members: ['Amy Mitty', 'Lauren Davey', 'Matilda Judges', 'Niall Moran', 'Laurann Lindsay'] },
   { n: 9,  name: 'Quiz Khalifa', color: '#7c7cff', members: ['Paul Stead', 'Arushi Suchak', 'Katie Jeffries', 'Rintje Barnes', 'Amber Stubbings'] },
   { n: 10, name: 'Quizzy McQuizface', color: '#a259ff', members: ['Saskia Davis', 'Amber Battista', 'Richard Carroll', 'Paddy Knight', 'Samantha Smith'] },
-  { n: 11, name: 'Agatha Quiztie', color: '#e054ff', members: ['Ryan Mckenna', 'Laia Mallafre i Martin', 'Eoghan McGee', 'Natty Harris', 'Alex Kurth'] },
+  { n: 11, name: 'Agatha Quiztie', color: '#e054ff', members: ['Ryan Mckenna', 'Laia Mallafre i Martin', 'Natty Harris', 'Alex Kurth'] },
   { n: 12, name: 'The Quizzly Bears', color: '#ff5fb1', members: ['Adam Thomas', 'Claire Barker', 'Georgia Marsden', 'Sophie Beaven', 'Honor Woodley'] },
   { n: 13, name: 'Quizness as Usual', color: '#ff6b6b', members: ['Harry Campbell', 'Lyba Bashir Choudhry', 'Ben Harrison', 'Emma Kemble', 'Madison Key'] },
   { n: 14, name: 'The Quizzard of Oz', color: '#f59e0b', members: ['Chloe Blois', 'Laura Swindells', 'Amita Belmont', 'El-Isha Foroze', 'Oscar Everard'] }
